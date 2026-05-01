@@ -11,6 +11,9 @@ function randString(count) {
   }
   return result;
 }
+
+content.textContent = randString(1700);
+
 scene.onmousemove = (e) => {
   content.textContent = randString(1700);
   let rect = content.getBoundingClientRect();
@@ -27,7 +30,12 @@ function Minus() {
   radius -= 10;
   content.style.setProperty("--radius", radius + "px");
 }
+
 function Reset() {
   radius = 500;
   content.style.setProperty("--radius", radius + "px");
 }
+
+window.Plus = Plus;
+window.Minus = Minus;
+window.Reset = Reset;
